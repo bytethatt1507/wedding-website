@@ -18,41 +18,48 @@
   "families": {
     "heading": "Our Families",
     "blessingIntro": "With the blessings of our elders and the love of our families",
-    "groomParentsLabel": "Son of",
-    "groomParentsNames": "Mr. Ashutosh Kumar Gupta & Mrs. Anita Gupta",
     "brideParentsLabel": "Daughter of",
     "brideParentsNames": "Mr. Nagendra Singh  Dhaila & Mrs. Sonal Dhaila",
+    "groomParentsLabel": "Son of",
+    "groomParentsNames": "Mr. Ashutosh Kumar Gupta & Mrs. Anita Gupta",
     "invitationClosing": "joyfully invite you to the wedding of their children"
   },
   "festivities": {
     "heading": "Wedding Festivities",
     "events": [
       {
-        "id": "engagement",
-        "title": "Engagement",
-        "date": "19 Feb 2027",
-        "time": "2:00 PM",
-        "iconAsset": "assets/icon-sangeet.webp"
-      },
-      {
-        "id": "mehendi",
-        "title": "Mehendi",
-        "date": "19 Feb 2027",
-        "time": "7:00 PM",
-        "iconAsset": "assets/icon-mehendi.webp"
+        "id": "ganeshpuja",
+        "title": "Ganesh Puja",
+        "date": "18 Feb 2027",
+        "time": "11:00 AM",
+        "iconAsset": "assets/icon-haldi.webp"
       },
       {
         "id": "haldi",
         "title": "Haldi",
-        "date": "20 Feb 2027",
-        "time": "10:00 AM",
+        "date": "18 Feb 2027",
+        "time": "11:00 AM",
         "iconAsset": "assets/icon-haldi.webp"
       },
       {
-        "id": "wedding",
-        "title": "Wedding",
+        "id": "mehendi",
+        "title": "Mehendi",
+        "date": "18 Feb 2027",
+        "time": "6:00 PM",
+        "iconAsset": "assets/icon-mehendi.webp"
+      },
+      {
+        "id": "baraat",
+        "title": "Baraat Swagat",
         "date": "20 Feb 2027",
-        "time": "9:00 PM",
+        "time": "8:00 PM",
+        "iconAsset": "assets/icon-sangeet.webp"
+      },
+      {
+        "id": "wedding",
+        "title": "Wedding Ceremony",
+        "date": "20 Feb 2027",
+        "time": "8:00 PM",
         "iconAsset": "assets/icon-wedding.webp"
       }
     ]
