@@ -54,13 +54,6 @@
         "date": "20 Feb 2027",
         "time": "8:00 PM",
         "iconAsset": "assets/icon-sangeet.webp"
-      },
-      {
-        "id": "wedding",
-        "title": "Wedding Ceremony",
-        "date": "20 Feb 2027",
-        "time": "8:00 PM",
-        "iconAsset": "assets/icon-wedding.webp"
       }
     ]
   },
@@ -75,7 +68,7 @@
     "dayNumber": "20",
     "month": "FEB",
     "year": "2027",
-    "time": "9:00 PM"
+    "time": "8:00 PM"
   },
   "venue": {
     "heading": "Venue & Location",
