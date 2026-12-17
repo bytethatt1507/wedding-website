@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "pageTitle": "Wedding Invitation — Avanee & Ayush",
+    "aspectRatio": "9:16",
+    "maxDesktopWidthPx": 430
+  },
+  "envelopeGate": {
+    "eyebrow": "THE WEDDING OF",
+    "coupleDisplay": "Avanee & Ayush",
+    "ctaLabel": "Click to Open"
+  },
+  "hero": {
+    "invocation": "|| Shree Radhe Krishnaaya Namah ||",
+    "partnerOne": "Ayush",
+    "connector": "weds",
+    "partnerTwo": "Avanee"
+  },
+  "families": {
+    "heading": "Our Families",
+    "blessingIntro": "With the blessings of our elders and the love of our families",
+    "groomParentsLabel": "Son of",
+    "groomParentsNames": "Mr. Ashutosh Kumar Gupta & Mrs. Anita Gupta",
+    "brideParentsLabel": "Daughter of",
+    "brideParentsNames": "Mr. Nagendra Singh  Dhaila & Mrs. Sonal Dhaila",
+    "invitationClosing": "joyfully invite you to the wedding of their children"
+  },
+  "festivities": {
+    "heading": "Wedding Festivities",
+    "events": [
+      {
+        "id": "engagement",
+        "title": "Engagement",
+        "date": "19 Feb 2027",
+        "time": "2:00 PM",
+        "iconAsset": "assets/icon-sangeet.webp"
+      },
+      {
+        "id": "mehendi",
+        "title": "Mehendi",
+        "date": "19 Feb 2027",
+        "time": "7:00 PM",
+        "iconAsset": "assets/icon-mehendi.webp"
+      },
+      {
+        "id": "haldi",
+        "title": "Haldi",
+        "date": "20 Feb 2027",
+        "time": "10:00 AM",
+        "iconAsset": "assets/icon-haldi.webp"
+      },
+      {
+        "id": "wedding",
+        "title": "Wedding",
+        "date": "20 Feb 2027",
+        "time": "9:00 PM",
+        "iconAsset": "assets/icon-wedding.webp"
+      }
+    ]
+  },
+  "ceremony": {
+    "heading": "The Wedding Ceremony",
+    "requestLines": [
+      "WE REQUEST THE HONOUR OF",
+      "YOUR GRACIOUS PRESENCE AS WE",
+      "TIE THE KNOT"
+    ],
+    "weekday": "SUNDAY",
+    "dayNumber": "20",
+    "month": "FEB",
+    "year": "2027",
+    "time": "9:00 PM"
+  },
+  "venue": {
+    "heading": "Venue & Location",
+    "name": "Narsingh Palace",
+    "location": "Haldwani, Uttarakhand",
+    "qrLabel": "Tap for Location",
+    "qrImageAsset": "assets/venue-qr.png",
+    "mapsUrl": "https://maps.google.com/?q=Narsingh+Palace+Haldwani+Uttarakhand",
+    "closingNote": "We look forward to celebrating this special day with you!"
+  }
+}
